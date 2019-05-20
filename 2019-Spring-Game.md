@@ -12,6 +12,8 @@
 | | | | |
 
 ## Schedule
+*Round-Robin Tournament
+*4 Teams enter to playoffs
 
 |    |bbb|ccc|ddd|eee|
 |----|---|---|---|---|
