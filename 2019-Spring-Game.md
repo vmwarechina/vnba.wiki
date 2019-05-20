@@ -1,4 +1,4 @@
-# 2018 vNBA
+# 2019 vNBA
 
 ## Teams and Players
 
@@ -29,20 +29,12 @@
 
 *2 Wins in one match to stand out
 
- Team1--------|
-
+ Team1________
               |_Match1____________Team1/2---------|
-
               |                                   |
-
- Team2--------|                                   |_FINAL_______________CHAMPION!!
-
+ Team2________|                                   |_FINAL_______________CHAMPION!!
                                                   |
-
- Team3--------|                                   |
-
+ Team3________|                                   |
               |_Match2____________Team3/4---------|
-
               |
-
- Team4--------|
+ Team4________|
