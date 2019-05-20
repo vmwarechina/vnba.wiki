@@ -28,7 +28,7 @@
 
 ## Playoff
 
-* 2 Wins in one match to stand out
+* 2 Wins in a match to stand out
 
 <pre>
  Team1________
