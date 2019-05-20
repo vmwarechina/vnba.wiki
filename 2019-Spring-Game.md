@@ -16,10 +16,11 @@
 
 *4 Teams enter to playoffs
 
+*W1 is 29, May. W1-1 means the first game of the week.
 
-|    |bbb|ccc|ddd|eee|
-|----|---|---|---|---|
-|aaa |   |   |   |   |
-|bbb |   |   |   |   |
-|ccc |   |   |   |   |
-|ddd |   |   |   |   |
+|    |bbb  |ccc  |ddd  |eee  |
+|----|-----|-----|-----|-----|
+|aaa |W1-1 |W5-1 |D3-1 |W4-2 |
+|bbb |-----|W2-1 |W4-1 |W5-2 |
+|ccc |-----|-----|W1-2 |W3-2 |
+|ddd |-----|-----|-----|W2-2 |
