@@ -30,11 +30,19 @@
 *2 Wins in one match to stand out
 
 Team1--------|
+
              |_Match1____________Team1/2---------|
+
              |                                   |
+
 Team2--------|                                   |_FINAL_______________CHAMPION!!
+
                                                  |
+
 Team3--------|                                   |
+
              |_Match2____________Team3/4---------|
+
              |
+
 Team4--------|
