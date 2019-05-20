@@ -2,6 +2,7 @@
 
 ## Teams and Players
 
+
 | aaa        | bbb       | ccc      | ddd         | eee              |
 | ---------- | --------- | -------- | ----------- | -----------      |
 | Player1    | Player2   | Player3  |  Player4    | Player5          |
@@ -27,14 +28,18 @@
 
 ## Playoff
 
-*2 Wins in one match to stand out
+### 2 Wins in one match to stand out
 
+<pre>
  Team1________
-              |_Match1____________Team1/2---------|
-              |                                   |
- Team2________|                                   |_FINAL_______________CHAMPION!!
-                                                  |
- Team3________|                                   |
-              |_Match2____________Team3/4---------|
+              |
+              |__Match1___________Team1/2-------------|
+              |                                       |
+ Team2________|                                       |
+                                                      |_FINAL_______________vNBA CHAMPION!!
+ Team3________                                        |
+              |                                       |
+              |_Match2____________Team3/4-------------|
               |
  Team4________|
+</pre>
