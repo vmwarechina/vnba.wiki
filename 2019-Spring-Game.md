@@ -5,7 +5,7 @@
 
 | aaa        | bbb       | ccc      | ddd        | eee         | fff              |
 | ---------- | --------- | -------- | -----------| ----------- | ----------- |
-| Mark    | Yingqi   | Chenyang  |DerekStephen(Captain)  |  Joe    | Stephen(Captain)           |
+| Mark    | Yingqi   | Chenyang  |Derek(Captain)  |  Joe    | Stephen(Captain)           |
 | Nolan    | Klaus   |  Wangyi |Jerry  | Leo     | jingchen         |
 | Peiyang(Captain)    | Dinglei(Captain)    | Roger  |Tao |  Michael(Captain)     | David     |
 | Elliot    |  Patrick  | Tank  |Yangyang  | Tim     | Ted     |
