@@ -3,13 +3,13 @@
 ## Teams and Players
 
 
-| aaa              | bbb              | ccc           | ddd          | eee             | fff              |
-| ----------       | ---------        | --------      | -----------  | -----------     | ----------- |
-| Mark             | Elliot           | Chenyang      |Derek(Captain)| Joe             | Stephen(Captain)   |
-| Yingqi           | Klaus            | Wangyi        |Jerry         | Leo             | jingchen         |
-| Peiyang(Captain) | Dinglei(Captain) | Roger(Captain)|Tao           | Michael(Captain)| David     |
-| Frankie          | Patrick          | Tank          |Yangyang      |Tim              | Nolan             |
-| Hank             | Wayne            | liuzhen       |Ted           | Sullivan        | Mario     |
+| aaa              | bbb              | ccc              | ddd          | eee             | fff              |
+| ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
+| Mark             | Elliot           | Chenyang(Captain)|Derek(Captain)| Joe             | Stephen(Captain)   |
+| Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen         |
+| Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David     |
+| Frankie          | Patrick          | Tank             |Yangyang      |Tim              | Nolan             |
+| Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario     |
 | | | | |
 
 ## Schedule
