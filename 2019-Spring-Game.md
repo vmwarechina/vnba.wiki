@@ -13,11 +13,11 @@
 | | | | |
 
 ## Schedule
-*Round-Robin Tournament
+- Round-Robin Tournament
 
-*4 Teams enter to playoffs
+- 4 Teams enter to playoffs
 
-*W1 is 29, May. W1-1 means the first game of the week.
+- W1 is 29, May. W1-1 means the first game of the week.
 *Captains should decide team color before each match.
 
 |    |bbb  |ccc  |ddd  |eee  |fff |
@@ -79,3 +79,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 - Team fouls and bonus free-throws: 2 free-throws awarded for each (non-shooting) foul after the 4th period (including player technical fouls).
 
 - Boundaries: The rectangle of the half playground. Please notice the center line does matter!
+
+
+## Prices
+- Top 3 teams take trophy home
