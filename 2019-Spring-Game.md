@@ -3,7 +3,7 @@
 ## Teams and Players
 - Total 33 Players
 
-| aaa              | bbb              | ccc              | ddd          | eee             | fff              |
+| aaa              | bbb              | ccc              | GodTellYou   | eee             | fff              |
 | ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
 | Mark             | Elliot           | Chenyang(Captain)|Derek(Captain)| Joe             | Stephen(Captain)   |
 | Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen         |
