@@ -1,7 +1,7 @@
 # 2019 vNBA
 
 ## Teams and Players
-
+- Total 32 Players
 
 | aaa              | bbb              | ccc              | ddd          | eee             | fff              |
 | ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
