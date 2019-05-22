@@ -20,13 +20,13 @@
 - W1 is on 29, May. W1-1 means the first game of the week.
 - Captains should decide team color before each match.
 
-|    |bbb  |ccc  |ddd  |eee  |fff |
+|    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANS |
 |----|-----|-----|-----|-----|----|
-|aaa |W1-1 |W5-2 |W4-1 |W3-3 |W2-2|
-|bbb |-----|W3-2 |W5-3 |W2-3 |W4-3|
-|ccc |-----|-----|W2-1 |W4-2 |W1-2|
-|ddd |-----|-----|-----|W1-3 |W3-1|
-|eee |-----|-----|-----|-----|W5-1|
+| DDD |W1-1 |W5-2 |W4-1 |W3-3 |W2-2|
+| VMC |-----|W3-2 |W5-3 |W2-3 |W4-3|
+| 笑嘻嘻 |-----|-----|W2-1 |W4-2 |W1-2|
+| GodTellYou |-----|-----|-----|W1-3 |W3-1|
+| I18N |-----|-----|-----|-----|W5-1|
 ## Playoff
 
 * 2 Wins in a match to stand out
