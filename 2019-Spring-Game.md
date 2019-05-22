@@ -3,12 +3,12 @@
 ## Teams and Players
 - Total 33 Players
 
-| aaa              | bbb              | ccc              | GodTellYou   | eee             | fff              |
+| DDD              | VMC              | ccc              | GodTellYou   | eee             | fff              |
 | ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
 | Mark             | Elliot           | Chenyang(Captain)|Derek(Captain)| Joe             | Stephen(Captain)   |
 | Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen         |
 | Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David     |
-| Frankie          | Patrick          | Tank             |Yangyang      |Tim              | Nolan             |
+| Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan             |
 | Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario     |
 | Kerry            |                  | Bernie           |              |                 | YangYang         |
 
@@ -17,7 +17,7 @@
 
 - 4 Teams enter to playoffs
 
-- W1 is 29, May. W1-1 means the first game of the week.
+- W1 is on 29, May. W1-1 means the first game of the week.
 - Captains should decide team color before each match.
 
 |    |bbb  |ccc  |ddd  |eee  |fff |
