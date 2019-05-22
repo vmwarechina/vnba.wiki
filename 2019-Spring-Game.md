@@ -3,7 +3,7 @@
 ## Teams and Players
 - Total 33 Players
 
-| DDD              | VMC              | ccc              | GodTellYou   | eee             | fff              |
+| DDD              | VMC              | 笑嘻嘻            | GodTellYou   | eee             | fff              |
 | ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
 | Mark             | Elliot           | Chenyang(Captain)|Derek(Captain)| Joe             | Stephen(Captain)   |
 | Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen         |
