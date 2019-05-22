@@ -4,13 +4,13 @@
 - Total 33 Players
 
 | DDD              | VMC              | 笑嘻嘻            | GodTellYou   | eee             | DJ-MANS            |
-| ----------       | ---------        | --------         | -----------  | -----------     | ----------- |
+| ----------       | ---------        | --------         | -----------  | -----------     | -----------        |
 | Mark             | Elliot           | Chenyang(Captain)|Derek(Captain)| Joe             | Stephen(Captain)   |
-| Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen         |
-| Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David     |
-| Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan             |
-| Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario     |
-| Kerry            |                  | Bernie           |              |                 | YangYang         |
+| Yingqi           | Klaus            | Wangyi           |Jerry         | Leo             | jingchen           |
+| Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David              |
+| Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan              |
+| Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario              | 
+| Kerry            |                  | Bernie           |              |                 | YangYang           |
 
 ## Schedule
 - Round-Robin Tournament
