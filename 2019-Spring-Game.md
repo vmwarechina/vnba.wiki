@@ -10,7 +10,7 @@
 | Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David     |
 | Frankie          | Patrick          | Tank             |Yangyang      |Tim              | Nolan             |
 | Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario     |
-| | | | |
+| Kerry            |                  | Bernie           |              |                 | YangYang         |
 
 ## Schedule
 - Round-Robin Tournament
