@@ -19,6 +19,7 @@
 
 - W1 is on 29, May. W1-1 means the first game of the week.
 - Captains should decide team color before each match.
+- The team with higher total points in this tournament to stand out to playoffs if there are same Wins count. 
 
 |    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANS |
 |----|-----|-----|-----|-----|----|
