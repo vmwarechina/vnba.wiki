@@ -21,7 +21,7 @@
 - Captains should decide team color before each match.
 - The team with higher total points in this tournament to stand out to playoffs if there are same Wins count. 
 
-|    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANS |
+|    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANYS |
 |----|-----|-----|-----|-----|----|
 | DDD |W1-1 |W5-2 |W4-1 |W3-3 |W2-2|
 | VMC |-----|W3-2 |W5-3 |W2-3 |W4-3|
