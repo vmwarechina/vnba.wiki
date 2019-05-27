@@ -71,7 +71,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 
 - Clock is continuous unless timeout or free-throws
 
-- Clock stopped when foul/free-throws/timeout/Offense and defense conversion after scoring in the last 2 min of second half. 
+- Clock stopped when Out of Bound, Foul, Free-throws, Timeout, Offense and defense conversion after scoring in the last 2 min of second half. 
 - All players must play more than 3 min per game as long as one reaches the basketball stadium
 
 - Offense and defense conversion: The offensive team should have at least 1 player to take the ball out of the 3-point line. **Please notice that 2 feet need passing the line and no touching!**
