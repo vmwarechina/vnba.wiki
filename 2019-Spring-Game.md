@@ -30,14 +30,14 @@
 | I18N |-----|-----|-----|-----|W5-1(change to W2-2)|
 
 ## Standing
-|  | W| L| 
-|--|--|--|
-|DDD|0|1|
-|VMC|1|0|
-|笑嘻嘻|1|0|
-|GodTellYou|0|1|
-|I18N|1|0|
-|DJ-MANYS|0|1|
+||Team | W| L| 
+|--|--|--|--|
+|1|VMC|1|0|
+|2|笑嘻嘻|1|0|
+|3|I18N|1|0|
+|4|DDD|0|1|
+|5|GodTellYou|0|1|
+|6|DJ-MANYS|0|1|
 ## Playoff
 
 * 2 Wins in a match to stand out
