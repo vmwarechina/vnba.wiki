@@ -23,11 +23,21 @@
 
 |    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANYS |
 |----|-----|-----|-----|-----|----|
-| DDD |W1-1 |W5-2 |W4-1 |W3-3 |W2-2|
-| VMC |-----|W3-2 |W5-3 |W2-3 |W4-3|
-| 笑嘻嘻 |-----|-----|W2-1 |W4-2 |W1-2|
-| GodTellYou |-----|-----|-----|W1-3 |W3-1|
-| I18N |-----|-----|-----|-----|W5-1|
+| DDD |W1-1(22:14 VMC Win) |W5-2 |W4-1 |W3-3 |W2-2(pending)|
+| VMC |-----|W3-2 |W5-3 |W2-3(pending) |W4-3|
+| 笑嘻嘻 |-----|-----|W2-1 |W4-2 |W1-2(18:15 笑嘻嘻 Win)|
+| GodTellYou |-----|-----|-----|W1-3(19:16 I18N Win) |W3-1|
+| I18N |-----|-----|-----|-----|W5-1(change to W2-2)|
+
+## Standing
+|  | W| L| 
+|--|--|--|
+|DDD|0|1|
+|VMC|1|0|
+|笑嘻嘻|1|0|
+|GodTellYou|0|1|
+|I18N|1|0|
+|DJ-MANYS|0|1|
 ## Playoff
 
 * 2 Wins in a match to stand out
@@ -85,3 +95,55 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 
 ## Prices
 - Top 3 teams take trophy home
+
+## Statistics
+### Score
+|Rank|Name | Avg. Score|
+|----|-----|-----------|
+|1|Derek| 15|
+|2|Michael| 8|
+|3|Joe| 8|
+|4|Chenyang|8|
+|5|David| 6|
+|6|Da YangYang|6|
+|7|Hank|6|
+|8|Patrick|6|
+|9|LeiDing|6|
+|10|Wangyi|5|
+|11|Elliot|4|
+|12|Klaus|4|
+|13|Tank|4|
+|14|Sullivan|4|
+|15|Stephen|3|
+|16|Peiyang|3|
+|17|Frankie|3|
+|18|Mark|2|
+|19|Wayne|2|
+|20|Ted|1|
+
+### Rebound
+|Rank|Name | Avg. Rebound|
+|----|-----|-------------|
+|1|Hank|6|
+|2|Sullivan|6|
+|3|Michael|6|
+|4|Chenyang|6|
+|5|Joe|5|
+|6|Derek|4|
+|7|Da Yangyang|4|
+|8|Stephen|4|
+|9|Mark|3|
+|10|Tank|2|
+|11|Klaus|2|
+|12|Ted|2|
+|13|Leo|2|
+|14|Nolan|2|
+|15|Jingchen|2|
+|16|David|1|
+|17|Frankie|1|
+|18|Ding|1|
+|19|Peiyang|1|
+|20|Elliot|1|
+|21|Roger|1|
+|22|Tao|1|
+|23|Jerry|1|
