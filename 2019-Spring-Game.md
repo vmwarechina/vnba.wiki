@@ -22,7 +22,7 @@
 - The team with higher total points in this tournament to stand out to playoffs if there are same Wins count. 
 
 |    | VMC  | 笑嘻嘻  | GodTellYou  | I18N  |DJ-MANYS |
-|----|-----|-----|-----|-----|----|
+|----|------------|------------|-----------|-----------|----------|
 | DDD |W1-1(22:14 VMC Win) |W5-2 |W4-1 |W3-3 |W2-2(pending)|
 | VMC |-----|W3-2 |W5-3 |W2-3(pending) |W4-3|
 | 笑嘻嘻 |-----|-----|W2-1 |W4-2 |W1-2(18:15 笑嘻嘻 Win)|
