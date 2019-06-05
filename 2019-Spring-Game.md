@@ -25,19 +25,20 @@
 |----|------------|------------|-----------|-----------|----------|
 | DDD |W1-1(22:14 VMC Win) |W5-2 |W4-1 |W3-3 |W2-2(pending)|
 | VMC |-----|W3-2 |W5-3 |W2-3(pending) |W4-3|
-| 笑嘻嘻 |-----|-----|W2-1 |W4-2 |W1-2(18:15 笑嘻嘻 Win)|
-| GodTellYou |-----|-----|-----|W1-3(19:16 I18N Win) |W3-1|
+| 笑嘻嘻 |-----|-----|W2-1 |W4-2(29:19 I18N Win) |W1-2(18:15 笑嘻嘻 Win)|
+| GodTellYou |-----|-----|-----|W1-3(19:16 I18N Win) |W3-1(24:16 DJ Win)|
 | I18N |-----|-----|-----|-----|W5-1(change to W2-2)|
 
 ## Standing
 ||Team | W| L| 
 |--|--|--|--|
-|1|VMC|1|0|
-|2|笑嘻嘻|1|0|
-|3|I18N|1|0|
-|4|DDD|0|1|
-|5|GodTellYou|0|1|
-|6|DJ-MANYS|0|1|
+|1|I18N|2|0|
+|2|笑嘻嘻|1|1|
+|3|DJ-MANYS|1|1|
+|4|VMC|1|0|
+|5|DDD|0|1|
+|6|GodTellYou|0|2|
+
 ## Playoff
 
 * 2 Wins in a match to stand out
@@ -98,52 +99,58 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 
 ## Statistics
 ### Score
-|Rank|Name | Avg. Score|
-|----|-----|-----------|
-|1|Derek| 15|
-|2|Michael| 8|
-|3|Joe| 8|
-|4|Chenyang|8|
-|5|David| 6|
-|6|Da YangYang|6|
-|7|Hank|6|
-|8|Patrick|6|
-|9|LeiDing|6|
-|10|Wangyi|5|
-|11|Elliot|4|
-|12|Klaus|4|
-|13|Tank|4|
-|14|Sullivan|4|
-|15|Stephen|3|
-|16|Peiyang|3|
-|17|Frankie|3|
-|18|Mark|2|
-|19|Wayne|2|
-|20|Ted|1|
+|Rank|Name | Avg. Score|Shots|Shoot %|
+|----|-----|-----------|------|-------|
+|1|Derek| 15|NA|NA|
+|2|Joe| 12|8-14|57%|
+|3|Michael| 9.5|5-19|26%|
+|4|David| 9.5|7-14|50%|
+|5|Tank|7.5|5-9|55%|
+|6|Chenyang|7|3-14|21%|
+|7|Da YangYang|6.5|3-8||37.5%|
+|8|Ted|6|5-19|26%|
+|9|Hank|6|NA|NA|
+|10|Patrick|6|NA|NA|
+|11|LeiDing|6|NA|NA|
+|12|Elliot|4|NA|NA|
+|13|Klaus|4|NA|NA|
+|14|Wangyi|3.5|1-7|14%|
+|15|Sullivan|3|1-11|9%|
+|16|Peiyang|3|NA|NA|
+|17|Frankie|3|NA|NA|
+|18|Stephen|2.5|1-2|50%|
+|19|ZhangYY|2|2-6|33%|
+|20|Mark|2|NA|NA|
+|21|Wayne|2|NA|NA|
+|22|Jerry|0.5|0-4|0%|
 
 ### Rebound
 |Rank|Name | Avg. Rebound|
 |----|-----|-------------|
-|1|Hank|6|
-|2|Sullivan|6|
-|3|Michael|6|
-|4|Chenyang|6|
-|5|Joe|5|
-|6|Derek|4|
-|7|Da Yangyang|4|
-|8|Stephen|4|
-|9|Mark|3|
-|10|Tank|2|
-|11|Klaus|2|
-|12|Ted|2|
-|13|Leo|2|
-|14|Nolan|2|
-|15|Jingchen|2|
-|16|David|1|
-|17|Frankie|1|
-|18|Ding|1|
-|19|Peiyang|1|
-|20|Elliot|1|
-|21|Roger|1|
-|22|Tao|1|
-|23|Jerry|1|
+|1|Sullivan|8.5|
+|2|Michael|8.5|
+|3|Joe|6|
+|4|Hank|6|
+|5|Tao|5.5|
+|6|Stephen|5|
+|7|WangYi|5|
+|8|Chenyang|4.5|
+|9|David|4|
+|10|Derek|4|
+|11|Da Yangyang|3.5|
+|12|Jingchen|3.5|
+|13|Mark|3|
+|14|Tank|3|
+|15|Jerry|2.5|
+|16|Klaus|2|
+|17|Ted|2|@
+|18|Leo|2|
+|19|Nolan|2|
+|20|ZhangYY|1|
+|21|Frankie|1|
+|22|Ding|1|
+|23|Peiyang|1|
+|24|Elliot|1|
+|25|Roger|1|
+|26|Liuzhen|0.5|
+|27|Mario|0.5|
