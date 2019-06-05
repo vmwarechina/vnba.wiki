@@ -107,7 +107,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 |4|David| 9.5|7-14|50%|
 |5|Tank|7.5|5-9|55%|
 |6|Chenyang|7|3-14|21%|
-|7|Da YangYang|6.5|3-8||37.5%|
+|7|Da YangYang|6.5|3-8|37.5%|
 |8|Ted|6|5-19|26%|
 |9|Hank|6|NA|NA|
 |10|Patrick|6|NA|NA|
