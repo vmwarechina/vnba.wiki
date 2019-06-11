@@ -1,7 +1,7 @@
 # 2019 vNBA
 
 ## Teams and Players
-- Total 33 Players
+- Total 34 Players
 
 | DDD              | VMC              | 笑嘻嘻            | GodTellYou   | I18N            | DJ-MANYS           |
 | ----------       | ---------        | --------         | -----------  | -----------     | -----------        |
@@ -11,7 +11,7 @@
 | Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan              |
 | Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario              | 
 | Kerry            |                  | Bernie           |              |                 | YangYang           |
-
+|                  |                  |Brady             |              |                 |                    |
 ## Schedule
 - Round-Robin Tournament
 
