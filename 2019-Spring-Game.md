@@ -99,59 +99,62 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 
 ## Statistics
 ### Score
-|Rank|Name | Avg. Score|Total Score|Shots|Shoot %|
-|----|-----|-----------|-----------|------|-------|
-|1|Joe| 10.6|32|11-19|57%|
-|2|Derek| 9.5|19|2-11|18%|
-|3|David| 9.3|28|9-25|36%|
-|4|Michael| 8.6|26|7-28|25%|
-|5|Ted|7.3|22|9-30|30%|
-|6|Da YangYang|6.3|19|5-17|29%|
-|7|Klaus|6|12|3-11|27%|
-|8|Hank|6|12|3-9|33%|
-|9|Wangyi|5.3|16|4-20|20%|
-|10|Tank|5|15|5-16|31%|
-|11|Chenyang|4.6|14|3-14|21%|
-|12|Patrick|4|8|1-7|14%|
-|13|Peiyang|3.5|7|1-6|16%|
-|14|LeiDing|3|6|0-3|0%|
-|15|Wayne|3|6|2-4|50%|
-|16|Stephen|2|6|1-2|50%|
-|17|Elliot|2|4|0-1|0%|
-|18|Sullivan|2|6|1-12|8%|
-|19|Frankie|1.5|3|0-3|0%|
-|20|ZhangYY|1.3|4|2-7|28%|
-|21|Mark|1.3|4|1-3|33%|
-|22|Leo|1|2|1-3|33%|
-|23|Jerry|0.3|1|0-5|0%|
+|Rank|Name | Avg. Score|Total Score|Games|Shots|Shoot %|
+|----|-----|-----------|-----------|-----|------|-------|
+|1|Joe| 10.6|32|3|11-19|57%|
+|2|Derek| 9.5|19|2|2-11|18%|
+|3|David| 9.3|28|3|9-25|36%|
+|4|Michael| 8.6|26|3|7-28|25%|
+|5|Ted|7.3|22|9-30|3|30%|
+|6|Da YangYang|6.3|19|3|5-17|29%|
+|7|Klaus|6|12|2|3-11|27%|
+|8|Hank|6|12|3-9|2|33%|
+|9|Wangyi|5.3|16|3|4-20|20%|
+|10|Tank|5|15|3|5-16|31%|
+|11|Chenyang|4.6|14|3|3-14|21%|
+|12|Patrick|4|8|2|1-7|14%|
+|13|Peiyang|3.5|7|2|1-6|16%|
+|14|LeiDing|3|6|2|0-3|0%|
+|15|Wayne|3|6|2|2-4|50%|
+|16|Stephen|2|6|3|1-2|50%|
+|17|Elliot|2|4|2|0-1|0%|
+|18|Sullivan|2|6|3|1-12|8%|
+|19|Frankie|1.5|3|2|0-3|0%|
+|20|ZhangYY|1.3|4|3|2-7|28%|
+|21|Mark|1.3|4|2|1-3|33%|
+|22|Leo|1|2|2|1-3|33%|
+|23|Jerry|0.3|1|3|0-5|0%|
 
 ### Rebound
-|Rank|Name | Avg. Rebound|
-|----|-----|-------------|
-|1|Sullivan|8.5|
-|2|Michael|8.5|
-|3|Joe|6|
-|4|Hank|6|
-|5|Tao|5.5|
-|6|Stephen|5|
-|7|WangYi|5|
-|8|Chenyang|4.5|
-|9|David|4|
-|10|Derek|4|
-|11|Da Yangyang|3.5|
-|12|Jingchen|3.5|
-|13|Mark|3|
-|14|Tank|3|
-|15|Jerry|2.5|
-|16|Klaus|2|
-|17|Ted|2|@
-|18|Leo|2|
-|19|Nolan|2|
-|20|ZhangYY|1|
-|21|Frankie|1|
-|22|Ding|1|
-|23|Peiyang|1|
-|24|Elliot|1|
-|25|Roger|1|
-|26|Liuzhen|0.5|
-|27|Mario|0.5|
+|Rank|Name | Avg. Rebound|Total Rebound|Games|
+|----|-----|-------------|-------------|-----|
+|1|Sullivan|7|21|3|
+|2|Michael|6.3|19|3|
+|3|Joe|6.3|19|3|
+|4|WangYi|6|18|3|
+|5|Hank|5.5|11|2|
+|6|Tao|5.3|16|3|
+|7|David|5.3|16|3|
+|8|Chenyang|4.3|13|3|
+|9|Leo|4|8|2|
+|10|Stephen|3.7|11|3|
+|11|Tank|3.7|11|3|
+|12|Ted|3.7|11|3|
+|13|Mark|3.5|7|2|
+|14|Jingchen|3.3|10|3|
+|15|Klaus|3|6|2|
+|16|Derek|3|6|2|
+|17|Bernie|3|3|1|
+|18|Da Yangyang|2.7|8|3|
+|19|Peiyang|2.5|5|2|
+|20|LeiDing|2.5|5|2|
+|21|Elliot|2|4|2|
+|22|Jerry|1.7|5|3|
+|23|Nolan|1.7|5|3|
+|24|Frankie|1|2|2|
+|25|Ding|1|2|2|
+|26|Roger|1|1|1|
+|27|Brady|1|1|1|
+|28|ZhangYY|0.7|2||3|
+|29|Liuzhen|0.67|2|3|
+|30|Mario|0.3|1|3|
