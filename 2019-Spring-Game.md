@@ -23,21 +23,21 @@
 
 |    | VMC  |   笑嘻嘻   | GodTellYou  | I18N  |DJ-MANYS |
 |----|------------|---------------|-----------|-----------|----------|
-| DDD |W1-1(22:14 VMC Win) |W5-2        |W4-1 |W3-3 |W2-2(changed to W3-2)|
-| VMC |-----|W3-2       |W5-3  |W2-3(changed to W3-1) |W4-3|
-| 笑嘻嘻 |-----|-----   |W2-1(changed to W3-3) |W2-2(29:19 I18N Win) |W1-2(18:15 笑嘻嘻 Win)|
+| DDD |W1-1(22:14 VMC Win) |W5-2        |W4-1 |W3-3 |W3-1(14:12 DJ Win)|
+| VMC |-----|W3-2       |W5-3  |W3-2(15:14 I18N Win) |W4-3|
+| 笑嘻嘻 |-----|-----   |W3-3(16:9 GodTellYou Win) |W2-2(29:19 I18N Win) |W1-2(18:15 笑嘻嘻 Win)|
 | GodTellYou |-----|-----   |-----|W1-3(19:16 I18N Win) |W2-1(24:16 DJ Win)|
 | I18N |-----|-----|-----   |-----|W5-1|
 
 ## Standing
 ||Team | W| L| 
 |--|--|--|--|
-|1|I18N|2|0|
-|2|笑嘻嘻|1|1|
-|3|DJ-MANYS|1|1|
-|4|VMC|1|0|
-|5|DDD|0|1|
-|6|GodTellYou|0|2|
+|1|I18N|3|0|
+|2|笑嘻嘻|1|2|
+|3|DJ-MANYS|2|1|
+|4|VMC|1|1|
+|5|DDD|0|2|
+|6|GodTellYou|1|2|
 
 ## Playoff
 
@@ -99,30 +99,31 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 
 ## Statistics
 ### Score
-|Rank|Name | Avg. Score|Shots|Shoot %|
-|----|-----|-----------|------|-------|
-|1|Derek| 15|NA|NA|
-|2|Joe| 12|8-14|57%|
-|3|Michael| 9.5|5-19|26%|
-|4|David| 9.5|7-14|50%|
-|5|Tank|7.5|5-9|55%|
-|6|Chenyang|7|3-14|21%|
-|7|Da YangYang|6.5|3-8|37.5%|
-|8|Ted|6|5-19|26%|
-|9|Hank|6|NA|NA|
-|10|Patrick|6|NA|NA|
-|11|LeiDing|6|NA|NA|
-|12|Elliot|4|NA|NA|
-|13|Klaus|4|NA|NA|
-|14|Wangyi|3.5|1-7|14%|
-|15|Sullivan|3|1-11|9%|
-|16|Peiyang|3|NA|NA|
-|17|Frankie|3|NA|NA|
-|18|Stephen|2.5|1-2|50%|
-|19|ZhangYY|2|2-6|33%|
-|20|Mark|2|NA|NA|
-|21|Wayne|2|NA|NA|
-|22|Jerry|0.5|0-4|0%|
+|Rank|Name | Avg. Score|Total Score|Shots|Shoot %|
+|----|-----|-----------|-----------|------|-------|
+|1|Joe| 10.6|32|11-19|57%|
+|2|Derek| 9.5|19|2-11|18%|
+|3|David| 9.3|28|9-25|36%|
+|4|Michael| 8.6|26|7-28|25%|
+|5|Ted|7.3|22|9-30|30%|
+|6|Da YangYang|6.3|19|5-17|29%|
+|7|Klaus|6|12|3-11|27%|
+|8|Hank|6|12|3-9|33%|
+|9|Wangyi|5.3|16|4-20|20%|
+|10|Tank|5|15|5-16|31%|
+|11|Chenyang|4.6|14|3-14|21%|
+|12|Patrick|4|8|1-7|14%|
+|13|Peiyang|3.5|7|1-6|16%|
+|14|LeiDing|3|6|0-3|0%|
+|15|Wayne|3|6|2-4|50%|
+|16|Stephen|2|6|1-2|50%|
+|17|Elliot|2|4|0-1|0%|
+|18|Sullivan|2|6|1-12|8%|
+|19|Frankie|1.5|3|0-3|0%|
+|20|ZhangYY|1.3|4|2-7|28%|
+|21|Mark|1.3|4|1-3|33%|
+|22|Leo|1|2|1-3|33%|
+|23|Jerry|0.3|1|0-5|0%|
 
 ### Rebound
 |Rank|Name | Avg. Rebound|
