@@ -109,7 +109,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 |6|Da YangYang|6.3|19|3|5-17|29%|
 |7|Klaus|6|12|2|3-11|27%|
 |8|Hank|6|12|2|3-9|33%|
-|9|Wangyi|5.3|16|3|4-20|20%|
+|9|Wangyi|5.3|16|3|7-22|20%|
 |10|Tank|5|15|3|5-16|31%|
 |11|Chenyang|4.6|14|3|3-14|21%|
 |12|Patrick|4|8|2|1-7|14%|
