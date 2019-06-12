@@ -33,11 +33,11 @@
 ||Team | W| L| 
 |--|--|--|--|
 |1|I18N|3|0|
-|2|笑嘻嘻|1|2|
-|3|DJ-MANYS|2|1|
+|2|DJ-MANYS|2|1|
+|3|笑嘻嘻|1|2|
 |4|VMC|1|1|
-|5|DDD|0|2|
-|6|GodTellYou|1|2|
+|5|GodTellYou|1|2|
+|6|DDD|0|2|
 
 ## Playoff
 
