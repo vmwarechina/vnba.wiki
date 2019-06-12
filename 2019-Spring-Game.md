@@ -101,7 +101,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 ### Score
 |Rank|Name | Avg. Score|Total Score|Games|Shots|Shoot %|
 |----|-----|-----------|-----------|-----|------|-------|
-|1|Joe| 10.6|32|3|11-19|57%|
+|1|Joe| 10.6|32|3|14-22|63%|
 |2|Derek| 9.5|19|2|2-11|18%|
 |3|David| 9.3|28|3|9-25|36%|
 |4|Michael| 8.6|26|3|7-28|25%|
