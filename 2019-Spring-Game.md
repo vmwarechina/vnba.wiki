@@ -10,7 +10,7 @@
 | Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David              |
 | Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan              |
 | Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario              | 
-| Kerry            |                  | Bernie           |              |                 | YangYang           |
+| Kerry            |                  | Bernie           |              | Yuxiang         | YangYang           |
 |                  |                  |Brady             |              |                 |                    |
 ## Schedule
 - Round-Robin Tournament
@@ -21,23 +21,23 @@
 - Captains should decide team color before each match.
 - The team with higher total points in this tournament to stand out to playoffs if there are same Wins count. 
 
-|    | VMC  |   笑嘻嘻   | GodTellYou  | I18N  |DJ-MANYS |
-|----|------------|---------------|-----------|-----------|----------|
-| DDD |W1-1(22:14 VMC Win) |W5-2        |W4-1 |W3-3 |W3-1(14:12 DJ Win)|
-| VMC |-----|W3-2（20:14 笑嘻嘻Win）       |W5-3  |W3-2(15:14 I18N Win) |W4-3|
-| 笑嘻嘻 |-----|-----   |W3-3(16:9 GodTellYou Win) |W2-2(29:19 I18N Win) |W1-2(18:15 笑嘻嘻 Win)|
-| GodTellYou |-----|-----   |-----|W1-3(19:16 I18N Win) |W2-1(24:16 DJ Win)|
-| I18N |-----|-----|-----   |-----|W5-1|
+|                 | VMC           |          笑嘻嘻   |        GodTellYou  |          I18N  |      DJ-MANYS |
+|------------|---------------|------------------|--------------------|----------------|---------------|
+| DDD        |W1-1(22:14 VMC Win)|W5-2(10:15 DDD Win)  |W4-1 |W3-3 |W3-1(14:12 DJ Win)|
+| VMC        |-----              |W3-2（20:14 笑嘻嘻Win）|W5-3  |W3-2(15:14 I18N Win) |W4-3|
+| 笑嘻嘻      |-----              |-----|W3-3(16:9 GodTellYou Win) |W2-2(29:19 I18N Win) |W1-2(18:15 笑嘻嘻 Win)|
+| GodTellYou |-----              |-----   |-----|W1-3(19:16 I18N Win) |W2-1(24:16 DJ Win)|
+| I18N       |-----              |-----|-----   |-----|W5-1(20:16 DJ Win)|
 
 ## Standing
 ||Team | W| L| 
 |--|--|--|--|
-|1|I18N|3|0|
-|2|DJ-MANYS|2|1|
-|3|笑嘻嘻|2|2|
+|1|I18N|3|1|
+|2|DJ-MANYS|3|1|
+|3|笑嘻嘻|2|3|
 |4|VMC|1|2|
 |5|GodTellYou|1|2|
-|6|DDD|0|2|
+|6|DDD|1|2|
 
 ## Playoff
 
