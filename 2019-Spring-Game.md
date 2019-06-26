@@ -115,7 +115,7 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 |12|Patrick|4.6|14|3|3-13|23%|
 |13|Tank|3.4|17|5|6-28|21%|
 |14|Wayne|3|6|2|2-4|50%|
-|15|Brady|3|6|2|3-8|37%|
+|15|Brady|2|6|3|3-8|37%|
 |16|LeiDing|2.6|8|3|1-8|12%|
 |17|Stephen|2|6|3|1-2|50%|
 |18|Elliot|2|6|3|1-3|33%|
@@ -130,33 +130,33 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 ### Rebound
 |Rank|Name | Avg. Rebound|Total Rebound|Games|
 |----|-----|-------------|-------------|-----|
-|1|Sullivan|7|21|3|
-|2|Michael|6.3|19|3|
-|3|Joe|6.3|19|3|
-|4|WangYi|6|18|3|
-|5|Hank|5.5|11|2|
-|6|Tao|5.3|16|3|
-|7|David|5.3|16|3|
-|8|Chenyang|4.3|13|3|
-|9|Leo|4|8|2|
-|10|Stephen|3.7|11|3|
-|11|Tank|3.7|11|3|
-|12|Ted|3.7|11|3|
-|13|Mark|3.5|7|2|
-|14|Jingchen|3.3|10|3|
-|15|Klaus|3|6|2|
+|1|Chenyang|6.6|33|5|
+|2|WangYi|6.2|31|5|
+|3|Joe|5.8|23|4|
+|4|Sullivan|5.5|22|4|
+|5|Michael|5.3|21|4|
+|6|David|5.3|21|4|
+|7|Tao|5.3|16|3|
+|8|Hank|5.0|15|3|
+|9|YingQi|4.7|13|3|
+|10|Klaus|4|12|3|
+|11|Stephen|3.7|11|3|
+|12|Leo|3.7|11|3|
+|13|Ted|3.7|11|3|
+|14|Mark|3.5|7|2|
+|15|Jingchen|3.3|13|4|
 |16|Derek|3|6|2|
 |17|Bernie|3|3|1|
-|18|Da Yangyang|2.7|8|3|
-|19|Peiyang|2.5|5|2|
-|20|LeiDing|2.5|5|2|
-|21|Elliot|2|4|2|
-|22|Jerry|1.7|5|3|
-|23|Nolan|1.7|5|3|
-|24|Frankie|1|2|2|
-|25|Ding|1|2|2|
+|18|Peiyang|3|9|3|
+|19|Tank|2.8|14|5|
+|20|Da Yangyang|2.7|11|4|
+|21|LeiDing|2.5|5|3|
+|22|Elliot|2.3|7|3|
+|23|Jerry|1.7|5|3|
+|24|Nolan|1.7|5|3|
+|25|Frankie|2|6|3|
 |26|Roger|1|1|1|
-|27|Brady|1|1|1|
+|27|Brady|1|3|3|
 |28|ZhangYY|0.7|2||3|
 |29|Liuzhen|0.67|2|3|
 |30|Mario|0.3|1|3|
