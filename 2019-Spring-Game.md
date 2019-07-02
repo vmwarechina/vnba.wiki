@@ -152,9 +152,9 @@ We follow [FIBA basketball rules](http://www.fiba.basketball/basic-rules). Below
 |20|Da Yangyang|2.7|11|4|
 |21|LeiDing|2.5|5|3|
 |22|Elliot|2.3|7|3|
-|23|Jerry|1.7|5|3|
-|24|Nolan|1.7|5|3|
-|25|Frankie|2|6|3|
+|23|Frankie|2|6|3|
+|24|Jerry|1.7|5|3|
+|25|Nolan|1.7|5|3|
 |26|Roger|1|1|1|
 |27|Brady|1|3|3|
 |28|ZhangYY|0.7|2||3|
