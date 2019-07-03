@@ -36,8 +36,8 @@
 |2|DJ-MANYS|3|2|92|
 |4|VMC|2|3|77|
 |3|笑嘻嘻|2|3|76|
-|5|GodTellYou|2|2||
-|6|DDD|2|2||
+|5|GodTellYou|2|2|68|
+|6|DDD|2|2|68|
 
 ## Playoff
 
