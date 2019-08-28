@@ -10,7 +10,7 @@
 | Peiyang(Captain) | Dinglei(Captain) | Roger            |Tao           | Michael(Captain)| David              |
 | Frankie          | Patrick          | Tank             |Yangyang      | Tim             | Nolan              |
 | Hank             | Wayne            | liuzhen          |Ted           | Sullivan        | Mario              | 
-| Kerry            |                  | Bernie           |              | Yuxiang         | YangYang           |
+| Kerry            |                  | Bernie           |Jiasheng      | Yuxiang         | YangYang           |
 |                  |                  |Brady             |              |                 |                    |
 ## Schedule
 - Round-Robin Tournament
@@ -41,18 +41,18 @@
 
 ## Playoff
 
-* 2 Wins in a match to stand out
+* 1 Win in a match to stand out
 
 <pre>
  GodTellYou___
               |
-              |__Match1________Team1/2-------------|
+              |__Match1________GodTellYou----------|
               |                                    |
  DDD__________|                                    |
-                                                   |_FINAL_________vNBA CHAMPION!!
- DJ-MANYS_____                                     |
+              |__Match3____Bronze                  |_FINAL_________vNBA CHAMPION!!
+ DJ-MANYS_____|                                    |
               |                                    |
-              |__Match2________Team3/4-------------|
+              |__Match2________I18N----------------|
               |
  I18N_________|
 </pre>
