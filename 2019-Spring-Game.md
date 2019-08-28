@@ -1,7 +1,10 @@
 # 2019 vNBA
+* Champion - GodTellYou
+* Second Prize - I18N
+* Third Prize - DJ-Manys
 
 ## Teams and Players
-- Total 34 Players
+- Total 35 Players
 
 | DDD              | VMC              | 笑嘻嘻            | GodTellYou   | I18N            | DJ-MANYS           |
 | ----------       | ---------        | --------         | -----------  | -----------     | -----------        |
@@ -49,7 +52,7 @@
               |__Match1________GodTellYou----------|
               |                                    |
  DDD__________|                                    |
-              |__Match3____Bronze                  |_FINAL_________vNBA CHAMPION!!
+              |__Match3____DJ-Manys                |____GodTellYou_______vNBA CHAMPION!!
  DJ-MANYS_____|                                    |
               |                                    |
               |__Match2________I18N----------------|
