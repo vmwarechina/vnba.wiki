@@ -1,7 +1,7 @@
 # 2019 vNBA
-* Champion - GodTellYou
-* Second Prize - I18N
-* Third Prize - DJ-Manys
+*** Champion - GodTellYou**
+*** Second Prize - I18N**
+*** Third Prize - DJ-Manys**
 
 ## Teams and Players
 - Total 35 Players
